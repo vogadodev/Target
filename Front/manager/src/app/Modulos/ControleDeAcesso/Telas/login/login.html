@@ -1,0 +1,55 @@
+<div class="login-container">
+  <div class="login-card glass">
+    <h1 class="logo">Target<span> Manager</span></h1>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <!-- EMAIL -->
+      <div class="form-group mb-3">
+        <input
+          formControlName="email"
+          type="email"
+          placeholder="E-mail"
+          class="input form-control"
+          autocomplete="username"
+        />
+        @if(form.get('email')?.invalid && form.get('email')?.touched) {
+        <div class="error">Insira um e-mail válido.</div>
+        }
+      </div>
+
+      <!-- SENHA -->
+      <div class="form-group mb-3 password-wrapper">
+        <input
+          [type]="showPassword ? 'text' : 'password'"
+          formControlName="password"
+          placeholder="Senha"
+          class="input form-control"
+          autocomplete="current-password"
+        />
+
+        <!-- botão pequeno e posicionado sobre o input -->
+        <button
+          type="button"
+          class="password-toggle"
+          aria-label="Mostrar senha"
+          (click)="togglePassword()"
+        >
+          <i class="bi" [ngClass]="showPassword ? 'bi-eye-slash' : 'bi-eye'"></i>
+        </button>
+
+        @if (form.get('password')?.invalid && form.get('password')?.touched) {
+        <div class="error">A senha deve ter no mínimo 6 caracteres.</div>
+        }
+      </div>
+
+      <!-- BOTÃO ENTRAR -->
+      <button class="btn btn-login w-100" [disabled]="loading">
+        @if (!loading) {
+        <span>Entrar</span>
+        } @if (loading) {
+        <span>Entrando...</span>
+        }
+      </button>
+    </form>
+  </div>
+</div>

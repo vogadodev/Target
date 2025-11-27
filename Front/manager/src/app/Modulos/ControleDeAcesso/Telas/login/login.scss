@@ -1,0 +1,112 @@
+/* login.component.scss */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.719);
+  backdrop-filter: blur(8px);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 350px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.logo span {
+  color: #f73606;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.input.form-control {
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 14px;
+  /* espaço à direita suficiente para o botão do olho */
+  padding-right: 50px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);
+}
+
+/* wrapper posiciona o botão sobre o input */
+.password-wrapper {
+  position: relative;
+}
+
+/* botão do olho: pequeno, circular e sobre o input */
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  padding: 0;
+  z-index: 2;
+}
+
+/* foco acessível */
+.password-toggle:focus {
+  outline: 2px solid rgba(255, 72, 0, 0.589);
+  outline-offset: 2px;
+}
+
+/* tamanho do ícone do bootstrap icons */
+.password-toggle .bi {
+  font-size: 1.05rem;
+}
+
+/* botão principal com gradiente */
+.btn-login {
+  margin-top: 12px;
+  padding: 11px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #f07501, #ffc400);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 8px 18px rgba(255, 102, 0, 0.16);
+}
+
+/* erros */
+.error {
+  font-size: 14px;
+  color: #e60606;
+  margin-top: 6px;
+  text-align: left;
+}
+.error-msg {
+  margin-top: 12px;
+  color: #ff7a7a;
+  text-align: center;
+}
+.input.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.863); /* branco translúcido */
+  font-style: italic; /* opcional */
+}
