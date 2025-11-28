@@ -24,11 +24,20 @@
 	    <AutoGen>True</AutoGen>
 	    <DependentUpon>ComumResource.resx</DependentUpon>
 	  </Compile>
+	  <Compile Update="Modulos\ESTOQUE\Resourcers\ProdutoResourcer.Designer.cs">
+	    <DesignTime>True</DesignTime>
+	    <AutoGen>True</AutoGen>
+	    <DependentUpon>ProdutoResourcer.resx</DependentUpon>
+	  </Compile>
 	</ItemGroup>
 	<ItemGroup>
 	  <EmbeddedResource Update="Modulos\COMUM\Resourcers\ComumResource.resx">
 	    <Generator>PublicResXFileCodeGenerator</Generator>
 	    <LastGenOutput>ComumResource.Designer.cs</LastGenOutput>
+	  </EmbeddedResource>
+	  <EmbeddedResource Update="Modulos\ESTOQUE\Resourcers\ProdutoResourcer.resx">
+	    <Generator>PublicResXFileCodeGenerator</Generator>
+	    <LastGenOutput>ProdutoResourcer.Designer.cs</LastGenOutput>
 	  </EmbeddedResource>
 	</ItemGroup>
 </Project>

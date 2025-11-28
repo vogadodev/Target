@@ -22,7 +22,7 @@ export class LoandingDashboard {
       setTimeout(() => {
         this.messageUser = 'Tudo Pronto!';
         setTimeout(() => {
-          this.route.navigate(['/vendas-dashboard']);
+          this.route.navigate(['/vendas']);
           setTimeout(() => {
             this.messageUser = 'Aproveite todo potencial do Target Manager! Redirecionando...';
           }, 1000);

@@ -24,7 +24,7 @@
         </li>
         }
       </ul>
-      @if(!validarLogin()){
+      @if(validarLogin()){
       <a routerLink="login" class="btn-login__cta btn btn-warning mb-2">Entrar</a>
       }@else{
       <div class="d-flex align-items-center gap-3">

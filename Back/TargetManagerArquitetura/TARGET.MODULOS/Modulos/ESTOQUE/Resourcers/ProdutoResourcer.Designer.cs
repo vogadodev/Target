@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace AVANADE.MODULOS.Modulos.AVANADE_ESTOQUE.Resourcers {
+namespace TARGET.MODULOS.Modulos.ESTOQUE.Resourcers {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace AVANADE.MODULOS.Modulos.AVANADE_ESTOQUE.Resourcers {
         public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("AVANADE.MODULOS.Modulos.AVANADE_ESTOQUE.Resourcers.ProdutoResourcer", typeof(ProdutoResourcer).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("TARGET.MODULOS.Modulos.ESTOQUE.Resourcers.ProdutoResourcer", typeof(ProdutoResourcer).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -57,15 +57,6 @@ namespace AVANADE.MODULOS.Modulos.AVANADE_ESTOQUE.Resourcers {
             }
             set {
                 resourceCulture = value;
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Campo categoria é obrigatório..
-        /// </summary>
-        public static string CategoriaObrigatorio {
-            get {
-                return ResourceManager.GetString("CategoriaObrigatorio", resourceCulture);
             }
         }
         
@@ -111,42 +102,6 @@ namespace AVANADE.MODULOS.Modulos.AVANADE_ESTOQUE.Resourcers {
         public static string EstaEmPromocaoObrigatorio {
             get {
                 return ResourceManager.GetString("EstaEmPromocaoObrigatorio", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fornecedor não existe, ou está desativado..
-        /// </summary>
-        public static string FornecedorInvalido {
-            get {
-                return ResourceManager.GetString("FornecedorInvalido", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Campo fornecedor  é obrigatório..
-        /// </summary>
-        public static string FornecedorObrigatorio {
-            get {
-                return ResourceManager.GetString("FornecedorObrigatorio", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Marca não existe, ou está desativada..
-        /// </summary>
-        public static string MarcaInvalida {
-            get {
-                return ResourceManager.GetString("MarcaInvalida", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Campo marca é obrigatório..
-        /// </summary>
-        public static string MarcaObrigatorio {
-            get {
-                return ResourceManager.GetString("MarcaObrigatorio", resourceCulture);
             }
         }
         
