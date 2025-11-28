@@ -1,7 +1,7 @@
-﻿using AVANADE.MODULOS.Modulos.AVANADE_COMUM.Resourcers;
-using TARGET.INFRA.ServicoComMensagemService;
+﻿using TARGET.INFRA.ServicoComMensagemService;
 using TARGET.MODULOS.Modulos.AUTH.DTOs.Request;
 using TARGET.MODULOS.Modulos.COMUM.Entidades;
+using TARGET.MODULOS.Modulos.COMUM.Resourcers;
 
 namespace TARGET.AUTH.API.Services.LoginServices
 {

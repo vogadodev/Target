@@ -8,14 +8,14 @@ namespace TARGET.MODULOS.Modulos.USUARIO.Maps
     {
         public void Configure(EntityTypeBuilder<UsuarioPassword> builder)
         {
-            builder.ToTable("AVA_USUARIOPASSWORD_UPW");
+            builder.ToTable("Password", "Auth");
 
             builder.HasKey(u => u.Id);
 
-            builder.Property(u => u.Id).HasColumnName("UPW_ID").IsRequired();
-            builder.Property(u => u.IdUsuario).HasColumnName("UPW_IDUSUARIO").IsRequired();
-            builder.Property(u => u.Hash).HasColumnName("UPW_HASHPASSWORD").IsRequired();
-            builder.Property(u => u.Salt).HasColumnName("UPW_SALTPASSWORD").IsRequired();
+            builder.Property(u => u.Id).IsRequired();
+            builder.Property(u => u.IdUsuario).IsRequired();
+            builder.Property(u => u.Hash).IsRequired();
+            builder.Property(u => u.Salt).IsRequired();
         }
     }
 }

@@ -8,12 +8,8 @@ namespace TARGET.MODULOS.Modulos.ESTOQUE.Repositories
     public class ProdutoRepository<T> : BaseRepository<Produto> where T : TargetDbContextComum<T>
     {
         public ProdutoRepository(T context) : base(context) { }
-        public async Task<Produto?> ObterPorIdComRelacionamentosAsync(Guid? id) =>
-            await DbSet.Include(p => p.Marca)
-            .Include(p => p.Categoria)
-            .Include(p => p.Avaliacoes)
-            .Include(p => p.Imagens)
-            .Include(p => p.Especificacoes)
+        public async Task<Produto?> ObterPorId(Guid? id) =>
+            await DbSet
             .AsSplitQuery()
             .AsNoTracking()
             .FirstOrDefaultAsync(p => p.Id == id);
@@ -25,18 +21,10 @@ namespace TARGET.MODULOS.Modulos.ESTOQUE.Repositories
           string? nomeCategoria,
           bool? emPromocao)
         {
-            return await DbSet
-                .Include(p => p.Marca)
-                .Include(p => p.Categoria)
-                .Include(p => p.Avaliacoes)
-                .Include(p => p.Imagens)
-                .Include(p => p.Especificacoes)
+            return await DbSet               
                 .AsNoTracking()
                 .Where(p =>
-
                     (string.IsNullOrWhiteSpace(nome) || p.Nome.Contains(nome)) &&
-                    (string.IsNullOrWhiteSpace(nomeMarca) || p.Marca != null && p.Marca.Nome.Contains(nomeMarca)) &&
-                    (string.IsNullOrWhiteSpace(nomeCategoria) || p.Categoria != null && p.Categoria.Nome.Contains(nomeCategoria)) &&
                     (!emPromocao.HasValue || p.EstaEmPromocao == emPromocao.Value)
                 )
                 .OrderByDescending(p => p.EstaEmPromocao)

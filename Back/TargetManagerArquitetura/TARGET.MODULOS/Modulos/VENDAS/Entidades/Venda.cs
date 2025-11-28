@@ -1,4 +1,5 @@
-﻿using TARGET.MODULOS.Modulos.VENDAS.Enums;
+﻿using TARGET.MODULOS.Modulos.USUARIO.Entidades;
+using TARGET.MODULOS.Modulos.VENDAS.Enums;
 
 namespace TARGET.MODULOS.Modulos.VENDAS.Entidades
 {
@@ -6,6 +7,7 @@ namespace TARGET.MODULOS.Modulos.VENDAS.Entidades
     {        
         public Guid Id { get; set; }
         public Guid? ClienteId { get; set; } 
+        public Guid? VendedorId { get; set; }
         public decimal ValorTotal { get; set; }        
         public StatusVendaEnum StatusVenda { get; set; }  
         public StatusPagamentoEnum StatusPagamento { get; set; }
@@ -14,6 +16,7 @@ namespace TARGET.MODULOS.Modulos.VENDAS.Entidades
         public bool EstaAtivo { get; set; }
 
         // Relacionamento
+       
         public ICollection<ItemVenda> ItensVenda { get; set; } = new List<ItemVenda>();
     }
 }

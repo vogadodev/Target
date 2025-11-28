@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { LoginModel } from '../../Models/login-model';
 import { LoginService } from '../../Services/login-service';
 import { CommonModule } from '@angular/common';
@@ -23,7 +23,7 @@ export class Login implements OnInit {
 
   montarForm(): FormGroup {
     return this.formBuilder.group({
-      email: [''],
+      email: ['', [Validators.required, Validators.email]],
       password: [''],
     });
   }
@@ -32,15 +32,14 @@ export class Login implements OnInit {
     if (this.form.invalid) return;
 
     this.loading = true;
+    const infoLogin = { ...this.form.value };
 
-    this.loginService.login(this.form.value).subscribe({
+    this.loginService.login(infoLogin).subscribe({
       next: () => {
         this.loading = false;
-        // redirecionar após login
         window.location.href = '/loanding-dashboard';
       },
       error: (err) => {
-        window.location.href = '/loanding-dashboard';
         this.loading = false;
         console.error(err);
       },

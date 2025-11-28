@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace AVANADE.MODULOS.Modulos.AVANADE_COMUM.Resourcers {
+namespace TARGET.MODULOS.Modulos.COMUM.Resourcers {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace AVANADE.MODULOS.Modulos.AVANADE_COMUM.Resourcers {
         public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("AVANADE.MODULOS.Modulos.AVANADE_COMUM.Resourcers.ComumResource", typeof(ComumResource).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("TARGET.MODULOS.Modulos.COMUM.Resourcers.ComumResource", typeof(ComumResource).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;

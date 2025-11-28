@@ -8,7 +8,7 @@ import { LoginModel } from '../Models/login-model';
   providedIn: 'root',
 })
 export class LoginService {
-  private apiUrl = 'https://localhost:7281';
+  private apiUrl = 'https://localhost:7281/api/v1/auth';
 
   private currentUserSubject = new BehaviorSubject<LoginModel | null>(null);
   public currentUser$ = this.currentUserSubject.asObservable();

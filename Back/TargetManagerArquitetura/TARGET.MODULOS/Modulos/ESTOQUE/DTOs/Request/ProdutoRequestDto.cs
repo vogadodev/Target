@@ -13,11 +13,6 @@ namespace TARGET.MODULOS.Modulos.ESTOQUE.DTOs.Request
         public bool EstaEmPromocao { get; set; }
         public bool TemFreteGratis { get; set; }
         public int? QuantidadeEstoque { get; set; }
-        public bool EstaAtivo { get; set; } = true;
-        public Guid MarcaId { get; set; }
-        public Guid CategoriaId { get; set; }
-        public Guid FornecedorId { get; set; }
-        public List<ProdutoEspecificacaoDto> Especificacoes { get; set; } = new List<ProdutoEspecificacaoDto>();
-        public List<ProdutoImagemDto> Imagens { get; set; } = new List<ProdutoImagemDto>();
+        public bool EstaAtivo { get; set; } = true;    
     }
 }

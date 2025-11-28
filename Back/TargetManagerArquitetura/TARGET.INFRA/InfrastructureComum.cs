@@ -95,8 +95,11 @@ namespace TARGET.INFRA
                 // Política que exige que o usuário seja do tipo "Adm"
                 options.AddPolicy(PoliciesTipoUsuario.ApenasAdm, policy =>
                     policy.RequireAuthenticatedUser()
-                          .RequireClaim("UserType", "Adm"));             
+                          .RequireClaim("UserType", "UserAdm"));
 
+                options.AddPolicy(PoliciesTipoUsuario.ApenasVendedor, policy =>
+                   policy.RequireAuthenticatedUser()
+                         .RequireClaim("UserType", "UserVendedor"));
 
             });
             return services;
@@ -109,7 +112,7 @@ namespace TARGET.INFRA
             {
                 options.AddDefaultPolicy(builder =>
                 {
-                    string[] origins = {"http://localhost:4200/"};
+                    string[] origins = { "http://localhost:4200" };
                     builder.
                      WithOrigins(origins)
                      .WithMethods("GET", "POST", "PUT", "PATCH", "DELETE")
@@ -131,7 +134,8 @@ namespace TARGET.INFRA
             services.AddDbContext<TDbContext>(options =>
             {
                 options.UseSqlServer(
-                    configuration.GetConnectionString("DbConnection")
+                    configuration.GetConnectionString("DbConnection"),
+                    b=> b.MigrationsAssembly(typeof(TDbContext).Assembly.FullName)
                 );
             });
         }

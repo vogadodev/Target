@@ -13,15 +13,16 @@ namespace TARGET.MODULOS.Modulos.USUARIO.Maps
     {
         public void Configure(EntityTypeBuilder<Usuario> builder)
         {
-            builder.ToTable("AVA_USUARIO_USU");
+            builder.ToTable("Usuario", "Auth");
+
             builder.HasKey(c => c.Id);
 
-            builder.Property(c => c.Id).HasColumnName("USU_ID").IsRequired();
-            builder.Property(c => c.NomeCompleto).HasColumnName("USU_NOME").IsRequired();
-            builder.Property(c => c.Email).HasColumnName("CLI_EMAIL").IsRequired();            
-            builder.Property(c => c.Tipo).HasColumnName("CLI_TIPO").IsRequired();
-            builder.Property(c => c.DataCadastro).HasColumnName("CLI_DATACADASTRO").IsRequired();
-            builder.Property(c => c.DataAtualizacao).HasColumnName("CLI_DATAATUALIZACAO");
+            builder.Property(c => c.Id).IsRequired();
+            builder.Property(c => c.NomeCompleto).IsRequired();
+            builder.Property(c => c.Email).IsRequired();            
+            builder.Property(c => c.Tipo).IsRequired();
+            builder.Property(c => c.DataCadastro).IsRequired();
+            builder.Property(c => c.DataAtualizacao);
 
             builder.HasIndex(u => u.Email).IsUnique();
 

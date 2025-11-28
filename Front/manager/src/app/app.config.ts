@@ -1,4 +1,6 @@
+import { authInterceptor } from './Comum/interceptors/auth-interceptor';
 import {
+  APP_INITIALIZER,
   ApplicationConfig,
   provideBrowserGlobalErrorListeners,
   provideZoneChangeDetection,
@@ -7,7 +9,8 @@ import { provideRouter } from '@angular/router';
 
 import { routes } from './app.routes';
 import { provideNgxMask } from 'ngx-mask';
-import { provideHttpClient } from '@angular/common/http';
+import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptors } from '@angular/common/http';
+import { messageHandlerInterceptor } from './Comum/interceptors/message-handler.interceptor';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -15,6 +18,6 @@ export const appConfig: ApplicationConfig = {
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes),
     provideNgxMask(),
-    provideHttpClient(),
+    provideHttpClient(withInterceptors([authInterceptor, messageHandlerInterceptor])),
   ],
 };

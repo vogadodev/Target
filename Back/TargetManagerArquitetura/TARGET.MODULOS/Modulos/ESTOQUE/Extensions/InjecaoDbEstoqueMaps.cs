@@ -7,15 +7,7 @@ namespace TARGET.MODULOS.Modulos.ESTOQUE.Extensions
     {
         public static void AddEntidadesMapsEstoque(ModelBuilder modelBuilder )
         {
-            modelBuilder.ApplyConfiguration(new ProdutoMap());
-            modelBuilder.ApplyConfiguration(new ArmazemMap());
-            modelBuilder.ApplyConfiguration(new AvaliacaoMap());
-            modelBuilder.ApplyConfiguration(new CategoriaMap());
-            modelBuilder.ApplyConfiguration(new EstoqueArmazemMap());
-            modelBuilder.ApplyConfiguration(new FornecedorMap());
-            modelBuilder.ApplyConfiguration(new MarcaMap());
-            modelBuilder.ApplyConfiguration(new ProdutoEspecificacaoMap());
-            modelBuilder.ApplyConfiguration(new ProdutoImagemMap());
+            modelBuilder.ApplyConfiguration(new ProdutoMap());           
         }
         public static void AddDTOsMapsEstoque(ModelBuilder modelBuilder)
         {

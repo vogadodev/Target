@@ -14,9 +14,6 @@
         Guid MarcaId,
         string NomeMarca,
         Guid CategoriaId,
-        string NomeCategoria,
-        List<AvaliacaoResponseDto> Avaliacoes,
-        List<ProdutoImagemDto> Imagens,
-        List<ProdutoEspecificacaoDto> Especificacoes
+        string NomeCategoria
     );
 }

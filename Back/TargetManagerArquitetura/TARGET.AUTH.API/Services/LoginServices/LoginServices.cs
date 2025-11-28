@@ -1,5 +1,4 @@
-﻿using AVANADE.MODULOS.Modulos.AVANADE_COMUM.Resourcers;
-using System.IdentityModel.Tokens.Jwt;
+﻿using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text.Json;
 using TARGET.AUTH.API.Data;
@@ -10,6 +9,7 @@ using TARGET.MODULOS.Modulos.AUTH.DTOs.Response;
 using TARGET.MODULOS.Modulos.AUTH.Repositories;
 using TARGET.MODULOS.Modulos.COMUM.Entidades;
 using TARGET.MODULOS.Modulos.COMUM.Enums;
+using TARGET.MODULOS.Modulos.COMUM.Resourcers;
 using TARGET.MODULOS.Modulos.USUARIO.Entidades;
 using TARGET.MODULOS.Modulos.USUARIO.Repositories;
 
